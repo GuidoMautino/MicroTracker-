@@ -1,0 +1,5 @@
+{
+  "name": "MicroTracker Consciente",
+  "description": "Una aplicación de seguimiento para protocolos de microdosis, enfocada en el registro consciente, métricas de bienestar y análisis de progreso.",
+  "requestFramePermissions": []
+}
